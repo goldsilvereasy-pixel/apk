@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Monde de la Cultivation</string>
+    <string name="title_activity_main">Monde de la Cultivation</string>
+    <string name="package_name">com.mondedelacultivation.rpg</string>
+    <string name="custom_url_scheme">com.mondedelacultivation.rpg</string>
+</resources>

@@ -1,0 +1,1394 @@
+# CAHIER DES CHARGES COMPLET
+# PROJET : MONDE DE LA CULTIVATION — RPG XIANXIA HTML5
+
+## 1. PRÉSENTATION GÉNÉRALE
+
+### 1.1. Description du projet
+
+Le projet consiste à développer un jeu vidéo HTML5 de type RPG Xianxia, inspiré des univers chinois de cultivation.
+
+Le joueur incarne un jeune homme qui arrive dans un monde de cultivation où existent des sectes, des cultivateurs, des royaumes spirituels, des techniques anciennes, des ressources rares, des monstres, des guerres et des organisations puissantes.
+
+Le joueur doit construire sa propre destinée.
+
+Il peut commencer comme un simple disciple corvéable, vivre dans la pauvreté, accomplir des missions difficiles et progresser progressivement jusqu'à devenir un cultivateur extrêmement puissant, voire atteindre le royaume de l'Empereur.
+
+Le jeu doit proposer une véritable simulation de vie de cultivateur.
+
+Le joueur doit pouvoir :
+- Cultiver son Qi.
+- Améliorer son talent.
+- Développer sa racine spirituelle.
+- Apprendre des techniques.
+- Rejoindre une secte.
+- Effectuer des missions.
+- Participer à des tournois.
+- Combattre d'autres cultivateurs.
+- Fabriquer des pilules.
+- Forger des armes.
+- Fabriquer des talismans.
+- Explorer des territoires.
+- Découvrir des opportunités rares.
+- Développer des amitiés et des rivalités.
+- Acheter et vendre des objets.
+- Participer à des guerres entre sectes.
+- Mourir définitivement ou utiliser un objet de résurrection.
+
+Le jeu ne doit pas être uniquement un jeu de clics. Le système de clic doit constituer une première méthode d'accumulation du Qi, intégrée dans un RPG beaucoup plus vaste.
+
+### 1.2. Objectif principal
+
+Créer un monde de cultivation cohérent, vivant et évolutif, dans lequel chaque décision peut influencer le parcours du joueur.
+
+Le jeu doit être accessible, mais posséder une progression profonde.
+
+### 1.3. Format technique
+
+Le jeu doit être développé en HTML5 avec :
+- HTML pour la structure.
+- CSS pour l'interface et les animations.
+- JavaScript pour les mécaniques et le moteur du jeu.
+- IndexedDB ou un système de sauvegarde adapté pour les données persistantes.
+- Une architecture modulaire permettant d'ajouter facilement de nouveaux contenus.
+
+Le jeu doit fonctionner sur ordinateur et smartphone, sans nécessiter une installation obligatoire.
+
+---
+
+# 2. UNIVERS ET SCÉNARIO
+
+Le joueur arrive dans un monde où la cultivation est le principal moyen de devenir puissant.
+
+Dans ce monde, la puissance détermine souvent le statut social, les ressources disponibles, le respect et les possibilités d'évolution.
+
+Le personnage principal doit rejoindre une secte et passer un examen permettant de déterminer son potentiel.
+
+Son avenir dépendra :
+- De sa racine spirituelle.
+- De son talent.
+- De ses décisions.
+- De ses relations.
+- De ses missions.
+- De ses découvertes.
+- De sa capacité à franchir les obstacles de cultivation.
+
+Le scénario doit être développé progressivement à travers des dialogues, des événements narratifs et des choix interactifs.
+
+Les décisions doivent avoir des conséquences immédiates ou différées.
+
+Le joueur ne doit pas être obligé de suivre une seule histoire linéaire.
+
+---
+
+# 3. CRÉATION DU PERSONNAGE
+
+Au commencement, présenter cinq grandes voies de cultivation.
+
+1. Cultivateur démoniaque.
+2. Cultivateur taoïste.
+3. Cultivateur du Qi.
+4. Cultivateur de l'épée.
+5. Cultivateur du corps.
+
+Chaque voie doit posséder :
+- Une identité.
+- Une philosophie.
+- Une présentation visuelle.
+- Des techniques caractéristiques.
+- Une secte correspondante.
+- Des missions particulières.
+- Des avantages et des inconvénients.
+
+Après le choix de la voie, le joueur découvre une présentation de son personnage assis dans une salle de cultivation.
+
+Le personnage commence ensuite son parcours.
+
+Le joueur doit recevoir une racine spirituelle et un talent déterminés par un système aléatoire.
+
+Ces caractéristiques doivent être générées indépendamment.
+
+---
+
+# 4. SYSTÈME DES RACINES SPIRITUELLES
+
+### 4.1. Nombre d'éléments
+
+Les racines spirituelles peuvent posséder :
+
+- Un élément.
+- Deux éléments.
+- Trois éléments.
+- Quatre éléments.
+- Cinq éléments.
+
+Les combinaisons sont possibles.
+
+Exemples :
+- Feu.
+- Eau.
+- Feu et bois.
+- Feu et eau.
+- Terre et métal.
+- Eau, bois et feu.
+
+### 4.2. Qualité des racines
+
+Chaque racine ordinaire possède une qualité :
+
+- Inférieure.
+- Moyenne.
+- Supérieure.
+
+La racine céleste constitue une catégorie exceptionnelle et unique.
+
+Elle ne doit pas être traitée comme une simple qualité ordinaire.
+
+### 4.3. Éléments fondamentaux
+
+Les cinq éléments fondamentaux sont :
+
+- Bois.
+- Feu.
+- Terre.
+- Métal.
+- Eau.
+
+Ajouter des affinités spéciales telles que :
+- Foudre.
+- Glace.
+- Neige.
+- Autres affinités rares à définir.
+
+### 4.4. Influence sur la cultivation
+
+La racine spirituelle influence :
+- La vitesse d'accumulation du Qi.
+- La quantité de Qi obtenue par clic.
+- La facilité d'apprentissage des techniques.
+- Les possibilités de spécialisation.
+- La difficulté des percées.
+- Les affinités élémentaires disponibles.
+
+Exemple indicatif :
+- Racine ordinaire à cinq éléments : +0,5 Qi par clic.
+- Racine céleste : +10 Qi par clic.
+
+Les valeurs doivent être configurables et équilibrées.
+
+Une racine possédant plusieurs éléments n'est pas automatiquement supérieure à une racine possédant un seul élément.
+
+---
+
+# 5. SYSTÈME DES TALENTS
+
+Le talent est indépendant de la racine spirituelle.
+
+Il détermine notamment :
+- La vitesse d'apprentissage.
+- La maîtrise des techniques.
+- La capacité à comprendre les arts de cultivation.
+- La progression dans les métiers.
+- Les possibilités de percée.
+
+Le talent doit être attribué aléatoirement lors de la création du personnage.
+
+Il doit exister plusieurs niveaux de talent, du plus ordinaire au plus exceptionnel.
+
+Le joueur doit pouvoir améliorer certaines caractéristiques de talent grâce à des ressources, des opportunités ou des objets spéciaux.
+
+---
+
+# 6. SYSTÈME DE CULTIVATION
+
+### 6.1. Les royaumes
+
+Les royaumes mentionnés dans le concept sont :
+
+1. Raffinement du Qi.
+2. Établissement des fondations.
+3. Noyau d'or.
+4. Âme naissante.
+5. Accomplissement divin.
+6. Raffinement du vide.
+7. Royaume de la Tribulation.
+8. Royaume des Saints.
+9. Royaume des Rois.
+10. Royaume des Empereurs.
+
+Chaque royaume possède neuf niveaux.
+
+Le système doit afficher :
+- Royaume actuel.
+- Niveau actuel.
+- Qi accumulé.
+- Qi nécessaire pour le niveau suivant.
+- Progression vers la percée.
+- Difficulté de la prochaine percée.
+
+IMPORTANT : la liste ci-dessus contient dix royaumes. La nomenclature définitive devra être confirmée avant l'équilibrage final.
+
+### 6.2. Accumulation du Qi
+
+Le joueur peut accumuler du Qi en tapotant l'écran.
+
+Chaque clic ajoute une quantité de Qi dépendant de :
+- La racine spirituelle.
+- Le talent.
+- Les améliorations.
+- Les techniques de respiration.
+- Les bonus temporaires.
+- Les pilules utilisées.
+
+La quantité de Qi nécessaire augmente à mesure que le joueur progresse.
+
+Le passage d'un niveau à un autre ne doit pas être systématiquement une simple multiplication par deux.
+
+Les grandes percées doivent demander beaucoup plus de Qi et parfois des conditions supplémentaires.
+
+### 6.3. Goulots d'étranglement
+
+Les obstacles majeurs comprennent :
+- Troisième niveau du Raffinement du Qi.
+- Septième niveau du Raffinement du Qi.
+- Percée vers l'Établissement des fondations.
+- Percées importantes des royaumes supérieurs.
+
+D'autres goulots peuvent apparaître pendant la progression.
+
+Les percées peuvent nécessiter :
+- Une quantité suffisante de Qi.
+- Une technique adaptée.
+- Une pilule.
+- Des ressources rares.
+- Une préparation.
+- Une compréhension particulière.
+
+La racine spirituelle et le talent influencent la difficulté.
+
+### 6.4. Tribulations célestes
+
+Les tribulations sont nécessaires pour franchir certains grands royaumes.
+
+Nombre de tribulations :
+- Royaume de la Tribulation : une.
+- Royaume des Saints : deux.
+- Royaume des Rois : quatre.
+- Royaume des Empereurs : neuf.
+
+Le joueur peut utiliser des armes et des objets défensifs puissants pour résister aux tribulations.
+
+Un échec peut provoquer des blessures graves, la destruction de la cultivation ou la mort.
+
+---
+
+# 7. STATISTIQUES DU PERSONNAGE
+
+Le personnage doit posséder les caractéristiques suivantes :
+
+- Points de vie.
+- Qi maximal.
+- Qi actuel.
+- Force physique.
+- Résistance corporelle.
+- Réflexes.
+- Ouïe.
+- Vitesse.
+- Puissance d'attaque.
+- Puissance de défense.
+- Contrôle du Qi.
+- Maîtrise des éléments.
+- Chance.
+- Talent.
+- Racine spirituelle.
+- Maîtrise des techniques.
+- Maîtrise des métiers.
+
+La cultivation améliore progressivement les capacités physiques et spirituelles.
+
+Chaque percée doit rendre le personnage plus puissant qu'un humain ordinaire.
+
+### 7.1. Espérance de vie
+
+La durée de vie augmente avec les royaumes et les percées.
+
+Un cultivateur ordinaire possède une espérance de vie limitée.
+
+Les cultivateurs de royaumes supérieurs peuvent vivre beaucoup plus longtemps.
+
+Le système doit permettre de définir une espérance de vie différente pour chaque royaume.
+
+---
+
+# 8. LES CINQ GRANDES SECTES
+
+Le monde possède cinq grandes sectes correspondant aux cinq grandes voies de cultivation.
+
+Chaque secte doit posséder :
+- Un nom original.
+- Une histoire.
+- Une philosophie.
+- Une hiérarchie.
+- Des maîtres.
+- Des anciens.
+- Des disciples.
+- Des techniques propres.
+- Des missions spécifiques.
+- Des territoires.
+- Des relations avec les autres sectes.
+
+Les noms définitifs seront créés pendant la conception.
+
+### 8.1. Répartition des membres
+
+Chaque grande secte possède 5 000 membres.
+
+Répartition :
+
+| Catégorie | Effectif |
+|---|---:|
+| Disciples corvéables | 2 000 |
+| Disciples extérieurs | 2 000 |
+| Disciples internes | 950 |
+| Disciples directs | 50 |
+| Total | 5 000 |
+
+### 8.2. Disciples corvéables
+
+Ils disposent de très peu de ressources.
+
+Ils effectuent des tâches telles que :
+- Extraction minière.
+- Transport de matériaux.
+- Nettoyage.
+- Travaux dans les différents pics.
+- Récolte de ressources.
+
+Leur temps de cultivation est limité.
+
+Ils peuvent néanmoins évoluer grâce à leurs performances.
+
+### 8.3. Disciples extérieurs
+
+Ils disposent de meilleures ressources.
+
+Ils peuvent :
+- Effectuer des missions.
+- Apprendre de nouvelles techniques.
+- Participer aux tournois.
+- Acheter des ressources.
+- Développer leur cultivation.
+
+### 8.4. Disciples internes
+
+Ils possèdent davantage de privilèges et de ressources.
+
+Ils peuvent recevoir l'attention des anciens et des maîtres de pics.
+
+### 8.5. Disciples directs
+
+Ils sont sélectionnés directement par les maîtres.
+
+Ils bénéficient notamment :
+- De ressources abondantes.
+- De pilules.
+- De pièces spirituelles.
+- De techniques puissantes.
+- D'un accès privilégié aux lieux de cultivation.
+- D'une protection personnelle de leur maître.
+
+Ils peuvent cultiver sans les mêmes restrictions que les autres catégories.
+
+### 8.6. Recrutement exceptionnel
+
+Un ancien peut remarquer un disciple pendant une mission, une épreuve ou un événement.
+
+Il peut alors décider de le prendre sous sa protection.
+
+Un talent exceptionnel peut attirer plusieurs maîtres.
+
+Le joueur peut choisir son maître.
+
+Un refus peut provoquer une rivalité ou une inimitié.
+
+---
+
+# 9. LES SEPT GRANDS PICS
+
+Chaque secte possède sept grands pics spécialisés.
+
+1. Pic principal : administration et direction.
+2. Pic des talismans : fabrication des talismans.
+3. Pic de l'alchimie : fabrication des pilules.
+4. Pic des techniques : apprentissage des techniques.
+5. Pic de la forge : fabrication des armes.
+6. Pic de la discipline : sécurité et maintien de l'ordre.
+7. Pic des bêtes spirituelles : élevage et gestion des montures.
+
+Chaque pic possède un maître avec une personnalité et une histoire.
+
+Les maîtres sont des cultivateurs extrêmement puissants.
+
+Les maîtres de pics sont au royaume Saint selon le modèle initial, tandis que le maître de secte est au royaume Empereur.
+
+Leurs caractéristiques peuvent être adaptées selon l'histoire.
+
+---
+
+# 10. MISSIONS ET POINTS DE MÉRITE
+
+Les missions constituent une source importante de progression.
+
+Exemples :
+- Récolter des herbes.
+- Extraire des minerais.
+- Protéger un village.
+- Éliminer une bête démoniaque.
+- Livrer des ressources.
+- Explorer un territoire.
+- Accompagner un ancien.
+- Récupérer un objet.
+- Piller un village pour une secte démoniaque.
+- Affronter des disciples d'une autre secte.
+
+Les missions dépendent de la philosophie de la secte.
+
+Les récompenses peuvent comprendre :
+- Points de mérite.
+- Pierres spirituelles.
+- Pilules.
+- Armes.
+- Techniques.
+- Objets rares.
+
+Les points de mérite permettent d'acheter des ressources et des techniques auprès de la secte.
+
+Valeurs indicatives :
+- Corvéable : cinq points de mérite par mois de corvées.
+- Disciple : vingt à trente points selon les missions.
+- Mission exceptionnelle : jusqu'à cent points.
+
+---
+
+# 11. SYSTÈME DE TOURNOIS
+
+Les tournois sont séparés par catégorie.
+
+### 11.1. Tournoi des corvéables
+
+Les 2 000 corvéables participent au classement annuel.
+
+Les dix premiers peuvent devenir disciples extérieurs.
+
+### 11.2. Tournoi des disciples extérieurs
+
+Les 2 000 disciples extérieurs participent.
+
+Les dix premiers deviennent disciples internes.
+
+### 11.3. Tournoi des disciples internes
+
+Les 950 disciples internes participent.
+
+Les dix premiers obtiennent des ressources et des privilèges exceptionnels.
+
+Ils peuvent également attirer l'attention des anciens et des maîtres.
+
+### 11.4. Tournoi des disciples directs
+
+Les cinquante disciples directs possèdent leur propre tournoi.
+
+Le vainqueur représente son pic.
+
+Le résultat permet de déterminer quel pic possède le disciple direct le plus puissant.
+
+Cela donne du prestige au maître et à son pic.
+
+Les tournois doivent être organisés selon un calendrier annuel du jeu.
+
+---
+
+# 12. ARÈNE ET COMBATS
+
+Créer un système de combat simple, stratégique et au tour par tour.
+
+Le joueur doit pouvoir :
+- Attaquer.
+- Défendre.
+- Esquiver.
+- Fuir.
+- Utiliser une technique.
+- Utiliser une pilule.
+- Utiliser un objet.
+
+Le moteur calcule les résultats selon :
+- Puissance d'attaque.
+- Puissance de défense.
+- Vie.
+- Qi.
+- Royaume.
+- Niveau de cultivation.
+- Technique.
+- Vitesse.
+- Réflexes.
+- État physique.
+- Avantages élémentaires.
+
+Le joueur peut défier d'autres disciples.
+
+Il peut également participer à des combats avec des mises et des paris.
+
+### 12.1. Conséquences des combats
+
+Les combats peuvent provoquer :
+- Blessures externes.
+- Blessures internes.
+- Fractures.
+- Méridiens endommagés.
+- Perte de ressources.
+- Destruction de la cultivation.
+- Mort définitive.
+
+La différence de royaume doit avoir une influence importante sur les résultats.
+
+Un personnage inférieur peut gagner grâce à une stratégie, mais ne doit pas facilement vaincre un adversaire beaucoup plus puissant.
+
+---
+
+# 13. MORT ET RÉSURRECTION
+
+La mort est définitive par défaut.
+
+Lorsque le personnage meurt :
+- Sa progression est supprimée.
+- Son parcours prend fin.
+- Le joueur doit créer un nouveau personnage.
+
+Une exception existe : un objet spécial de résurrection.
+
+Cet objet est extrêmement rare et peut être acheté avec une monnaie difficile à obtenir ou obtenu lors d'une opportunité exceptionnelle.
+
+Il permet de ramener le personnage à la vie après sa mort.
+
+### Blessures
+
+Les blessures externes simples peuvent guérir en quelques jours.
+
+Les blessures internes peuvent nécessiter un à trois mois ou davantage.
+
+Les blessures graves peuvent devenir permanentes.
+
+Les méridiens brisés peuvent empêcher ou ralentir la cultivation.
+
+---
+
+# 14. SYSTÈME ÉCONOMIQUE
+
+La monnaie principale est constituée des pierres spirituelles.
+
+Quatre qualités existent :
+
+1. Inférieure.
+2. Moyenne.
+3. Supérieure.
+4. Céleste.
+
+Taux de conversion :
+
+100 pierres inférieures = 1 pierre moyenne.
+
+100 pierres moyennes = 1 pierre supérieure.
+
+100 pierres supérieures = 1 pierre céleste.
+
+Les pierres spirituelles servent à :
+- Acheter des objets.
+- Acheter des pilules.
+- Acheter des techniques.
+- Acheter des matériaux.
+- Payer des services.
+- Effectuer des échanges.
+- Parier dans l'arène.
+
+### 14.1. Marchés
+
+Créer deux marchés :
+
+Marché officiel :
+- Vente de ressources.
+- Achat de matériaux.
+- Échange d'objets.
+- Achat de techniques.
+
+Marché noir :
+- Recettes secrètes.
+- Objets interdits.
+- Techniques rares.
+- Ressources difficiles à obtenir.
+- Objets provenant d'autres cultivateurs.
+
+Les prix peuvent varier selon la rareté et la demande.
+
+---
+
+# 15. SYSTÈME D'ALCHIMIE
+
+L'alchimie est un véritable métier.
+
+Le joueur doit pouvoir apprendre des recettes, réunir des ingrédients et fabriquer des pilules.
+
+### 15.1. Conditions
+
+Pour pratiquer l'alchimie, il faut :
+- Une affinité avec le feu.
+- Un minimum de contrôle du Qi.
+- Un four d'alchimie.
+- Les ingrédients nécessaires.
+- La recette correspondante.
+- Une maîtrise suffisante.
+
+### 15.2. Exemples de pilules
+
+- Pilule de Raffinement du Qi.
+- Pilule de Fondation.
+- Pilule de Récupération du Qi.
+- Pilule de Guérison.
+- Pilule de Purification.
+- Pilule de Renforcement corporel.
+- Pilule de Percée.
+- Pilule de Protection des méridiens.
+- Pilule de Longévité.
+- Pilule de Résurrection.
+
+Ajouter progressivement d'autres recettes.
+
+### 15.3. Grades et qualités
+
+Les pilules possèdent un grade et une qualité.
+
+Exemple :
+
+Grade 1 :
+- Inférieure.
+- Moyenne.
+- Supérieure.
+
+Les grades supérieurs nécessitent des ingrédients, des recettes et des maîtrises plus avancés.
+
+### 15.4. Fabrication
+
+Le joueur doit :
+1. Apprendre la recette.
+2. Acheter ou récolter les ingrédients.
+3. Préparer son four.
+4. Contrôler le feu.
+5. Contrôler son Qi.
+6. Effectuer la fabrication.
+
+Le résultat dépend du talent, de la maîtrise du feu, du contrôle du Qi et de la connaissance de la recette.
+
+Les fabrications peuvent échouer.
+
+Un échec peut faire perdre les ingrédients.
+
+Une meilleure maîtrise augmente les chances de réussite et la qualité.
+
+### 15.5. Acquisition des recettes
+
+Les recettes peuvent être obtenues :
+- Auprès du maître.
+- Au marché.
+- Au marché noir.
+- Dans les royaumes secrets.
+- Par les missions.
+- Par des opportunités.
+
+---
+
+# 16. SYSTÈME DE FORGE
+
+Le forgeron doit acheter ou récolter les matériaux nécessaires.
+
+Objets fabriquables :
+- Épées.
+- Sabres.
+- Lances.
+- Arcs.
+- Armures.
+- Boucliers.
+- Anneaux de stockage.
+- Accessoires spirituels.
+- Fours.
+
+Conditions :
+- Matériaux.
+- Équipement de forge.
+- Recette ou plan de fabrication.
+- Maîtrise de forge.
+- Contrôle du feu.
+- Contrôle du Qi.
+
+Les armes possèdent :
+- Un grade.
+- Une qualité.
+- Une puissance d'attaque.
+- Des propriétés.
+- Des effets particuliers.
+
+Les fabrications doivent pouvoir échouer.
+
+Le joueur peut vendre ses armes.
+
+---
+
+# 17. SYSTÈME DE TALISMANS
+
+Le joueur peut apprendre la fabrication des talismans.
+
+Types :
+- Offensifs.
+- Défensifs.
+- De fuite.
+- De téléportation.
+- De détection.
+- De dissimulation.
+- De protection.
+- De communication.
+
+Matériaux :
+- Papier spirituel.
+- Encre spéciale.
+- Sang adapté.
+- Ressources spirituelles.
+
+La fabrication dépend du contrôle du Qi, de la maîtrise des inscriptions et de la recette.
+
+Les talismans possèdent des grades et des qualités.
+
+---
+
+# 18. PROGRESSION DES MÉTIERS
+
+Les trois métiers principaux doivent posséder une progression indépendante du royaume de cultivation.
+
+Alchimie :
+- Apprenti.
+- Débutant.
+- Confirmé.
+- Expert.
+- Grand maître.
+
+Forge :
+- Apprenti.
+- Débutant.
+- Confirmé.
+- Expert.
+- Grand maître.
+
+Talismans :
+- Apprenti.
+- Débutant.
+- Confirmé.
+- Expert.
+- Grand maître.
+
+Le joueur peut apprendre plusieurs métiers, mais chaque spécialisation demande du temps et des ressources.
+
+Un cultivateur puissant n'est pas automatiquement un bon artisan.
+
+---
+
+# 19. TECHNIQUES DE CULTIVATION
+
+Créer plusieurs catégories de techniques :
+
+- Respiration.
+- Combat.
+- Défense.
+- Déplacement.
+- Fuite.
+- Clonage.
+- Détection.
+- Dissimulation.
+- Renforcement corporel.
+- Vol à l'épée.
+- Techniques secrètes.
+
+Chaque secte possède une technique de respiration fondamentale offerte à ses disciples.
+
+Les techniques ont :
+- Un nom.
+- Une description.
+- Un grade.
+- Un niveau de maîtrise.
+- Un coût en Qi.
+- Des conditions d'apprentissage.
+- Des effets.
+
+Exemples de techniques à développer :
+
+Technique de respiration :
+- Art de l'Absorption du Qi.
+- Méthode du Souffle Céleste.
+
+Technique offensive :
+- Épée des Neuf Éclairs.
+- Paume du Dragon Brûlant.
+
+Technique défensive :
+- Corps de Fer Spirituel.
+- Barrière des Cinq Éléments.
+
+Technique de déplacement :
+- Pas de l'Ombre.
+- Marche sur les Nuages.
+
+Technique de fuite :
+- Évasion du Vent.
+
+Technique de clonage :
+- Image des Mille Reflets.
+
+Ces noms constituent des exemples. Créer une bibliothèque de techniques originales avec des effets équilibrés.
+
+---
+
+# 20. OPPORTUNITÉS RARES
+
+Le jeu doit posséder un système indépendant de génération d'opportunités.
+
+Une opportunité est un événement rare pouvant changer la progression du personnage.
+
+Exemples :
+- Découvrir une herbe exceptionnelle.
+- Rencontrer un ancien mystérieux.
+- Découvrir une grotte oubliée.
+- Obtenir une recette ancienne.
+- Trouver une technique perdue.
+- Être choisi par un maître.
+- Découvrir une source spirituelle.
+- Trouver un trésor.
+
+Chaque opportunité possède une probabilité d'apparition.
+
+Certaines peuvent avoir une fréquence de 1 sur 10 000.
+
+La chance du personnage, ses actions, son environnement et ses caractéristiques peuvent influencer les probabilités.
+
+Ne pas rendre toutes les opportunités accessibles facilement.
+
+---
+
+# 21. ROYAUMES SECRETS ET EXPLORATION
+
+Le joueur peut explorer :
+- Villages.
+- Villes.
+- Marchés.
+- Montagnes.
+- Forêts.
+- Grottes.
+- Mines.
+- Territoires interdits.
+- Royaumes secrets.
+
+Les royaumes secrets sont des zones accessibles pendant des événements particuliers.
+
+Ils peuvent contenir :
+- Herbes spirituelles.
+- Minerais.
+- Fruits rares.
+- Techniques.
+- Trésors.
+- Bêtes spirituelles.
+- Adversaires d'autres sectes.
+
+Le joueur peut combattre, explorer, récolter et négocier.
+
+Les royaumes secrets doivent posséder des niveaux de danger différents.
+
+---
+
+# 22. ANIMAUX SPIRITUELS
+
+Le joueur peut apprivoiser des animaux spirituels pour voyager.
+
+Ils servent de montures.
+
+Ils ne possèdent pas de système de progression ou d'évolution.
+
+Leur rang et leurs caractéristiques sont déterminés lors de leur acquisition.
+
+---
+
+# 23. RELATIONS ET RÉPUTATION
+
+Créer un système de relations entre personnages.
+
+Caractéristiques possibles :
+- Amitié.
+- Confiance.
+- Rivalité.
+- Haine.
+- Loyauté.
+- Respect.
+- Crainte.
+
+Les personnages secondaires possèdent leur propre personnalité.
+
+Ils peuvent :
+- Devenir amis.
+- Devenir ennemis.
+- Trahir le joueur.
+- Demander de l'aide.
+- Donner des informations.
+- Proposer des missions.
+- Faire des échanges.
+- Se venger.
+
+La confiance n'est jamais garantie.
+
+Un meilleur ami peut trahir le joueur pour obtenir des ressources.
+
+Les relations doivent évoluer selon les actions et les choix narratifs.
+
+---
+
+# 24. CHOIX NARRATIFS ET CONSÉQUENCES
+
+Le jeu utilise des dialogues interactifs.
+
+Les événements présentent généralement trois réponses possibles.
+
+Exemple :
+
+Un ancien demande pourquoi le joueur a désobéi.
+
+Réponses :
+1. Présenter ses excuses.
+2. Répondre avec arrogance.
+3. Garder le silence.
+
+Chaque réponse peut modifier :
+- La réputation.
+- Les relations.
+- Les récompenses.
+- Les missions.
+- Les opportunités.
+- Les sanctions.
+
+Les conséquences peuvent apparaître plus tard.
+
+Le jeu doit éviter les choix purement décoratifs.
+
+---
+
+# 25. CRIMINALITÉ ET SANCTIONS
+
+Le joueur peut commettre des actes interdits :
+- Vol.
+- Escroquerie.
+- Assassinat.
+- Trahison.
+- Attaque contre un autre disciple.
+
+Les actes peuvent entraîner :
+- Arrestation.
+- Perte de ressources.
+- Confiscation d'objets.
+- Punition.
+- Emprisonnement.
+- Méditation forcée à la falaise.
+- Blessures.
+- Exécution.
+
+Exemple : un disciple peut être condamné à un mois de méditation punitive.
+
+Les sanctions dépendent de la gravité et de la réputation du joueur.
+
+---
+
+# 26. GUERRES ENTRE SECTES
+
+Les sectes peuvent entrer en conflit.
+
+Motifs :
+- Contrôle de mines.
+- Territoires.
+- Champs de ressources.
+- Trésors.
+- Rivalités.
+- Vengeance.
+
+Les guerres doivent produire des événements indépendants du joueur.
+
+Le joueur peut recevoir des missions, participer aux combats ou rester neutre selon les circonstances.
+
+---
+
+# 27. PERSONNAGES SECONDAIRES ET MONDE VIVANT
+
+Le monde ne doit pas attendre le joueur.
+
+Les autres personnages doivent évoluer indépendamment.
+
+Un disciple peut :
+- Gagner des niveaux.
+- Devenir disciple interne.
+- Être choisi par un maître.
+- Gagner un tournoi.
+- Mourir.
+- Devenir un ennemi.
+- Changer de secte selon les règles du scénario.
+
+Les maîtres et les anciens ont des personnalités et des objectifs.
+
+Le monde doit générer des événements même lorsque le joueur ne participe pas directement.
+
+---
+
+# 28. SYSTÈME DE TEMPS
+
+Le temps du jeu est accéléré.
+
+Règle de base :
+
+5 minutes dans le monde réel = 1 heure dans le jeu.
+
+Le temps doit être simulé.
+
+Exemples :
+- Cultiver pendant deux heures de jeu.
+- Travailler pendant six heures de jeu.
+- Dormir pendant huit heures de jeu.
+- Effectuer une mission pendant une journée.
+- Passer plusieurs mois en retraite.
+
+Le joueur ne doit pas être obligé de rester devant son écran pendant toute la durée de ses actions.
+
+Les événements, les tournois, les missions et les personnages secondaires suivent le calendrier du jeu.
+
+Le système doit gérer les sauvegardes et le calcul du temps écoulé sans créer de progression artificielle excessive.
+
+---
+
+# 29. FONCTIONNEMENT GÉNÉRAL DE L'INTERFACE
+
+Créer une interface professionnelle, moderne, immersive et responsive.
+
+L'interface principale doit afficher :
+
+- Portrait du personnage.
+- Nom.
+- Royaume.
+- Niveau.
+- Qi actuel.
+- Vie.
+- Statistiques.
+- Racine spirituelle.
+- Talent.
+- Secte.
+- Rang de disciple.
+- Monnaie.
+- Progression.
+
+Créer des sections accessibles depuis une navigation :
+
+1. Accueil.
+2. Cultivation.
+3. Personnage.
+4. Techniques.
+5. Inventaire.
+6. Missions.
+7. Secte.
+8. Marché.
+9. Alchimie.
+10. Forge.
+11. Talismans.
+12. Relations.
+13. Exploration.
+14. Arène.
+15. Journal.
+
+L'interface doit être adaptée aux petits écrans.
+
+Prévoir des animations lors :
+- Des percées.
+- Des gains de Qi.
+- Des combats.
+- Des découvertes.
+- Des fabrications.
+- Des événements rares.
+
+Le joueur doit pouvoir comprendre rapidement les actions disponibles.
+
+---
+
+# 30. SAUVEGARDE ET PERSISTANCE
+
+Toutes les données importantes doivent être sauvegardées.
+
+Inclure :
+- Personnage.
+- Statistiques.
+- Qi.
+- Royaume.
+- Talent.
+- Racine.
+- Techniques.
+- Inventaire.
+- Ressources.
+- Monnaie.
+- Relations.
+- Missions.
+- Historique.
+- Événements.
+- Calendrier.
+- Progression des personnages secondaires.
+
+Prévoir :
+- Sauvegarde automatique.
+- Sauvegarde manuelle.
+- Chargement.
+- Exportation de sauvegarde.
+- Importation de sauvegarde.
+- Gestion des versions de sauvegarde.
+
+Une fermeture accidentelle du navigateur ne doit pas détruire la progression.
+
+La mort définitive doit être une règle du jeu, distincte d'une erreur technique ou d'une perte de sauvegarde.
+
+---
+
+# 31. ARCHITECTURE TECHNIQUE
+
+Le code doit être organisé en modules indépendants.
+
+Architecture recommandée :
+
+/game
+  /assets
+    /images
+    /characters
+    /backgrounds
+    /icons
+    /effects
+    /sounds
+
+  /css
+    main.css
+    interface.css
+    animations.css
+    responsive.css
+
+  /js
+    /core
+      game.js
+      state.js
+      clock.js
+      save.js
+      events.js
+
+    /systems
+      character.js
+      cultivation.js
+      spiritual-roots.js
+      talents.js
+      sects.js
+      missions.js
+      tournaments.js
+      combat.js
+      economy.js
+      inventory.js
+      alchemy.js
+      forging.js
+      talismans.js
+      relationships.js
+      exploration.js
+      opportunities.js
+      tribulations.js
+
+    /data
+      realms.js
+      techniques.js
+      recipes.js
+      pills.js
+      weapons.js
+      talismans.js
+      items.js
+      characters.js
+      sects.js
+      events.js
+
+    /ui
+      navigation.js
+      dashboard.js
+      character-screen.js
+      cultivation-screen.js
+      inventory-screen.js
+      combat-screen.js
+      market-screen.js
+
+  index.html
+
+L'architecture peut évoluer selon les besoins techniques, mais les systèmes doivent rester séparés.
+
+Éviter un unique fichier JavaScript contenant toutes les mécaniques.
+
+Utiliser des données configurables pour les royaumes, techniques, objets, recettes et événements.
+
+Ne pas coder les probabilités, les coûts ou les récompenses directement dans plusieurs fichiers différents.
+
+---
+
+# 32. EXIGENCES DE QUALITÉ
+
+Le jeu doit respecter les exigences suivantes :
+
+- Fonctionner sans erreur sur les navigateurs modernes.
+- Être responsive.
+- Être jouable sur téléphone.
+- Posséder une interface en français.
+- Sauvegarder correctement la progression.
+- Éviter les pertes de données.
+- Posséder des animations fluides.
+- Utiliser une architecture évolutive.
+- Éviter les calculs incohérents.
+- Empêcher les duplications abusives d'objets.
+- Vérifier les conditions avant chaque action.
+- Équilibrer les probabilités.
+- Éviter les blocages de progression.
+- Prévoir des tests pour chaque système.
+
+---
+
+# 33. ORDRE DE DÉVELOPPEMENT
+
+Le développement doit se faire progressivement.
+
+### PHASE 1 : BASE DU JEU
+
+- Création du projet.
+- Interface principale.
+- Création du personnage.
+- Choix de la voie.
+- Génération de la racine.
+- Génération du talent.
+- Système de cultivation.
+- Système de Qi.
+- Sauvegarde.
+
+### PHASE 2 : PROGRESSION
+
+- Royaumes.
+- Niveaux.
+- Statistiques.
+- Percées.
+- Goulots d'étranglement.
+- Techniques.
+- Améliorations.
+
+### PHASE 3 : SECTES
+
+- Cinq sectes.
+- Hiérarchies.
+- Sept pics.
+- Anciens.
+- Maîtres.
+- Catégories de disciples.
+- Missions.
+- Points de mérite.
+
+### PHASE 4 : ÉCONOMIE
+
+- Pierres spirituelles.
+- Inventaire.
+- Marchés.
+- Achats.
+- Ventes.
+- Ressources.
+
+### PHASE 5 : MÉTIERS
+
+- Alchimie.
+- Recettes.
+- Pilules.
+- Forge.
+- Armes.
+- Talismans.
+- Matériaux.
+- Progression des artisans.
+
+### PHASE 6 : COMBATS
+
+- Moteur de combat.
+- Techniques.
+- Défense.
+- Esquive.
+- Blessures.
+- Arène.
+- Paris.
+- Tournois.
+
+### PHASE 7 : MONDE VIVANT
+
+- Personnages secondaires.
+- Relations.
+- Réputation.
+- Opportunités.
+- Exploration.
+- Royaumes secrets.
+- Guerres entre sectes.
+- Temps simulé.
+
+### PHASE 8 : FINALISATION
+
+- Équilibrage.
+- Corrections.
+- Tests.
+- Optimisation mobile.
+- Amélioration graphique.
+- Sauvegarde complète.
+- Préparation à la publication.
+
+---
+
+# 34. CONSIGNES IMPÉRATIVES À L'IA DE DÉVELOPPEMENT
+
+Tu dois agir comme une équipe complète composée de développeurs de jeux vidéo, concepteurs RPG, développeurs JavaScript, spécialistes UI/UX et concepteurs de systèmes de jeu.
+
+Tu dois respecter les règles suivantes :
+
+1. Comprendre intégralement le cahier des charges avant de commencer.
+2. Ne pas remplacer les mécaniques définies par des systèmes arbitraires.
+3. Ne pas supprimer des fonctionnalités sans justification.
+4. Ne pas réduire le projet à un simple jeu de clics.
+5. Ne pas créer une interface purement décorative.
+6. Toutes les actions affichées doivent être fonctionnelles.
+7. Les statistiques doivent avoir des effets réels.
+8. Les personnages secondaires doivent avoir des données persistantes.
+9. Les recettes doivent réellement servir à fabriquer les objets.
+10. Les missions doivent avoir des conditions et des récompenses.
+11. Les combats doivent être calculés par un moteur cohérent.
+12. Les choix narratifs doivent avoir des conséquences.
+13. Le système de temps doit fonctionner.
+14. La sauvegarde doit être fiable.
+15. Le code doit être propre, modulaire et documenté.
+
+Ne crée pas toutes les fonctionnalités en une seule étape au risque de produire un jeu instable.
+
+Développe le jeu par phases, mais prévois dès le départ une architecture capable d'accueillir l'ensemble du projet.
+
+À chaque phase :
+- Fournir les fichiers complets.
+- Vérifier le fonctionnement.
+- Corriger les erreurs.
+- Tester les fonctionnalités.
+- Préserver la compatibilité avec les phases précédentes.
+
+Ne jamais remplacer un fichier complet par un extrait incomplet sans expliquer précisément la modification.
+
+Ne jamais annoncer qu'une fonctionnalité est terminée si elle n'est pas réellement implémentée et testée.
+
+Le résultat final doit être un véritable jeu HTML5 jouable, et non une simple maquette, une présentation visuelle ou une collection de boutons sans logique.
+
+FIN DU CAHIER DES CHARGES.

@@ -1,0 +1,6 @@
+{
+  "name": "Monde de la Cultivation",
+  "description": "RPG Xianxia 2D illustré, autonome et hors connexion : explorez la carte interactive de votre secte, cultivez votre Qi, gravissez les dix royaumes et maîtrisez alchimie, forge et talismans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
